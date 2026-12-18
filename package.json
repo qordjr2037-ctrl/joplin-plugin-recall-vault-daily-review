@@ -1,0 +1,24 @@
+{
+  "name": "joplin-plugin-recall-vault-daily-review",
+  "version": "1.0.0",
+  "description": "Turn the ==highlighted== passages and quotes in your notes into short daily spaced-repetition review cards, with a link back to the source note.",
+  "license": "MIT",
+  "author": "DeskWorks AI",
+  "homepage": "https://github.com/qordjr2037-ctrl/joplin-plugin-recall-vault-daily-review",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qordjr2037-ctrl/joplin-plugin-recall-vault-daily-review.git"
+  },
+  "keywords": [
+    "joplin-plugin",
+    "highlights",
+    "spaced-repetition",
+    "review"
+  ],
+  "files": [
+    "publish"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  }
+}

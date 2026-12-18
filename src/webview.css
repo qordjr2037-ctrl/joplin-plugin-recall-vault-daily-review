@@ -1,0 +1,8 @@
+.rv{font-family:var(--joplin-font-family);font-size:var(--joplin-font-size);color:var(--joplin-color);padding:10px}
+.rv-head{display:flex;justify-content:space-between;margin-bottom:10px;font-weight:600}
+.rv-muted{color:var(--joplin-color-faded);font-weight:400}
+.rv-card blockquote{margin:0 0 8px;padding:10px 12px;border-left:3px solid var(--joplin-color-faded);background:var(--joplin-background-color-hover3)}
+.rv-source{color:var(--joplin-url-color);font-size:.9em}
+.rv-buttons{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.rv button{padding:6px 12px;border:1px solid var(--joplin-divider-color);background:var(--joplin-button-background-color);color:var(--joplin-button-color);border-radius:4px;cursor:pointer}
+.rv button.rv-cta{font-weight:600}
