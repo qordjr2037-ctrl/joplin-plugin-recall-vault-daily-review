@@ -2,9 +2,9 @@
   "manifest_version": 1,
   "id": "com.deskworksai.RecallVaultDailyReview",
   "app_min_version": "2.10.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Recall Vault Daily Review",
-  "description": "Turn the ==highlighted== passages and quotes in your notes into short daily spaced-repetition review cards, with a link back to the source note.",
+  "description": "Spaced repetition flashcards (Anki-style SRS) from your notes: turn ==highlighted== passages, Kindle quotes and reading notes into short daily review cards to memorize and study, with a link back to the source note.",
   "author": "DeskWorks AI",
   "homepage_url": "https://github.com/qordjr2037-ctrl/joplin-plugin-recall-vault-daily-review",
   "repository_url": "https://github.com/qordjr2037-ctrl/joplin-plugin-recall-vault-daily-review",
@@ -15,7 +15,11 @@
     "flashcards",
     "reading notes",
     "kindle",
-    "quotes"
+    "quotes",
+    "anki",
+    "srs",
+    "memorize",
+    "study"
   ],
   "categories": [
     "productivity",
@@ -24,6 +28,6 @@
   "platforms": [
     "desktop"
   ],
-  "_publish_hash": "sha256:b4ac0d0e30063d5c1d411fd49fda8435d5137fbd0c28691b37c1fdc9e37862d0",
+  "_publish_hash": "sha256:2a16edfbde58aeb1aca8696f9b24d18ca5ce756d32b0e46d31f3fa9bcc92b2ed",
   "_publish_commit": ""
 }

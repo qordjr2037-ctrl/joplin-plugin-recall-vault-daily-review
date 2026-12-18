@@ -1,7 +1,7 @@
 {
   "name": "joplin-plugin-recall-vault-daily-review",
-  "version": "1.0.0",
-  "description": "Turn the ==highlighted== passages and quotes in your notes into short daily spaced-repetition review cards, with a link back to the source note.",
+  "version": "1.0.1",
+  "description": "Spaced repetition flashcards (Anki-style SRS) from your notes: turn ==highlighted== passages, Kindle quotes and reading notes into short daily review cards to memorize and study, with a link back to the source note.",
   "license": "MIT",
   "author": "DeskWorks AI",
   "homepage": "https://github.com/qordjr2037-ctrl/joplin-plugin-recall-vault-daily-review",
@@ -13,7 +13,11 @@
     "joplin-plugin",
     "highlights",
     "spaced-repetition",
-    "review"
+    "review",
+    "flashcards",
+    "anki",
+    "srs",
+    "kindle"
   ],
   "files": [
     "publish"
