@@ -1,5 +1,9 @@
 # Recall Vault Daily Review for Joplin
 
+> **Free Readwise & Anki SM-2 alternative for Joplin** — Turn highlights, Kindle clippings, and Markdown notes into daily spaced-repetition review cards with zero cloud lock-in.
+> **[Try the 5-second free browser demo (no signup)](https://qordjr2037-ctrl.github.io/workflow-playbooks/recall-vault/?src=gh-joplin)** · **[Automated Team / Pro Vault Sync](https://4eok.185.8.106.224.sslip.io/h/M118?utm_source=gh-joplin)**
+
+
 Reread what you highlighted, a few passages a day, before you forget it.
 
 The plugin collects the passages you marked in your notes and brings them back as short review cards in a side panel. Each card links back to the note it came from. Press **Got it** and the card comes back after 1, 3, 8 days and longer; press **Again** and it returns tomorrow.
